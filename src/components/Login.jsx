@@ -48,7 +48,7 @@ const Login = () => {
 
           <div>
             <ReCAPTCHA
-              sitekey="6Le4DxAtAAAAAAu7cRSbLAVEkprukpc16ZaeDXBA"
+              sitekey=""
               onChange={(token)=> setCaptcha(token)}
             />
           </div>
