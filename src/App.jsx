@@ -1,13 +1,13 @@
-import { useState } from 'react'
-
 import './App.css'
+import Counter from './components/useMemo/Counter'
+
 
 function App() {
  
 
  return (
   <>
-   
+ <Counter />
   </>
  )
 }
